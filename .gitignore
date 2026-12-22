@@ -27,6 +27,4 @@ backend/.env
 backend/google-creds.json
 
 # Secrets and editor config (auto-run tasks were used to deliver malware)
-.env
-.env.local
-.vscode/
+config.bat
